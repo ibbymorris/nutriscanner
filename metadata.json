@@ -1,0 +1,6 @@
+{
+  "name": "Orynn NutriScan",
+  "description": "AI-powered meal tracking and nutritional scanning prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
